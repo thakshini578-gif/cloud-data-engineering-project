@@ -1,0 +1,501 @@
+order_id,order_date,product,category,quantity,unit_price,total_sales,customer_location,payment_method
+ORD00001,2025-12-20,Laptop,Electronics,3,150000,450000,Negombo,Card
+ORD00002,2026-03-13,Chair,Furniture,1,25000,25000,Colombo,Card
+ORD00003,2026-01-02,Water Bottle,Accessories,5,1500,7500,Kurunegala,Card
+ORD00004,2026-09-24,Laptop,Electronics,2,150000,300000,Kandy,Card
+ORD00005,2026-05-07,Water Bottle,Accessories,3,1500,4500,Galle,Cash
+ORD00006,2026-03-13,Laptop,Electronics,4,150000,600000,Negombo,Bank Transfer
+ORD00007,2026-01-10,Notebook,Stationery,1,800,800,Colombo,Card
+ORD00008,2026-10-21,Pen,Stationery,1,250,250,Colombo,Cash
+ORD00009,2026-11-14,Keyboard,Electronics,2,8500,17000,Colombo,Card
+ORD00010,2026-11-04,Notebook,Stationery,5,800,4000,Batticaloa,Card
+ORD00011,2025-12-14,Pen,Stationery,1,250,250,Jaffna,Card
+ORD00012,2026-04-26,Water Bottle,Accessories,4,1500,6000,Galle,Bank Transfer
+ORD00013,2026-06-26,Water Bottle,Accessories,5,1500,7500,Kurunegala,Cash
+ORD00014,2026-07-06,Notebook,Stationery,5,800,4000,Matara,Bank Transfer
+ORD00015,2026-04-08,Water Bottle,Accessories,5,1500,7500,Batticaloa,Bank Transfer
+ORD00016,2026-04-11,Notebook,Stationery,3,800,2400,Colombo,Bank Transfer
+ORD00017,2026-10-26,Keyboard,Electronics,1,8500,8500,Batticaloa,Bank Transfer
+ORD00018,2025-12-20,Chair,Furniture,2,25000,50000,Kurunegala,Card
+ORD00019,2026-01-31,Water Bottle,Accessories,4,1500,6000,Negombo,Bank Transfer
+ORD00020,2026-01-21,Pen,Stationery,4,250,1000,Kurunegala,Cash
+ORD00021,2026-04-09,Phone,Electronics,5,95000,475000,Negombo,Bank Transfer
+ORD00022,2026-07-05,Desk,Furniture,1,55000,55000,Kurunegala,Cash
+ORD00023,2026-04-08,Notebook,Stationery,5,800,4000,Colombo,Bank Transfer
+ORD00024,2026-08-29,Chair,Furniture,4,25000,100000,Galle,Bank Transfer
+ORD00025,2026-03-05,Pen,Stationery,2,250,500,Kandy,Bank Transfer
+ORD00026,2026-02-01,Pen,Stationery,4,250,1000,Batticaloa,Cash
+ORD00027,2025-11-30,Laptop,Electronics,2,150000,300000,Batticaloa,Cash
+ORD00028,2026-11-16,Laptop,Electronics,3,150000,450000,Kurunegala,Bank Transfer
+ORD00029,2026-05-18,Chair,Furniture,4,25000,100000,Matara,Cash
+ORD00030,2026-09-26,Mouse,Electronics,5,4500,22500,Negombo,Bank Transfer
+ORD00031,2026-01-03,Desk,Furniture,1,55000,55000,Negombo,Card
+ORD00032,2026-11-06,Laptop,Electronics,5,150000,750000,Matara,Cash
+ORD00033,2026-07-20,Water Bottle,Accessories,4,1500,6000,Colombo,Card
+ORD00034,2026-04-25,Chair,Furniture,4,25000,100000,Colombo,Bank Transfer
+ORD00035,2025-12-27,Desk,Furniture,4,55000,220000,Kurunegala,Cash
+ORD00036,2025-12-02,Keyboard,Electronics,4,8500,34000,Negombo,Bank Transfer
+ORD00037,2026-04-01,Keyboard,Electronics,3,8500,25500,Galle,Bank Transfer
+ORD00038,2026-09-10,Mouse,Electronics,1,4500,4500,Matara,Bank Transfer
+ORD00039,2026-05-23,Chair,Furniture,2,25000,50000,Jaffna,Card
+ORD00040,2026-01-08,Desk,Furniture,2,55000,110000,Kurunegala,Bank Transfer
+ORD00041,2026-11-16,Mouse,Electronics,2,4500,9000,Matara,Card
+ORD00042,2025-12-17,Laptop,Electronics,2,150000,300000,Batticaloa,Bank Transfer
+ORD00043,2026-01-05,Laptop,Electronics,3,150000,450000,Batticaloa,Bank Transfer
+ORD00044,2026-08-16,Pen,Stationery,3,250,750,Matara,Cash
+ORD00045,2026-01-24,Keyboard,Electronics,5,8500,42500,Kurunegala,Bank Transfer
+ORD00046,2026-01-18,Water Bottle,Accessories,5,1500,7500,Kandy,Card
+ORD00047,2026-10-02,Water Bottle,Accessories,1,1500,1500,Kurunegala,Cash
+ORD00048,2026-11-17,Bag,Accessories,3,7500,22500,Negombo,Card
+ORD00049,2025-12-08,Water Bottle,Accessories,2,1500,3000,Galle,Card
+ORD00050,2026-03-23,Chair,Furniture,4,25000,100000,Colombo,Bank Transfer
+ORD00051,2026-11-18,Mouse,Electronics,2,4500,9000,Galle,Cash
+ORD00052,2026-05-16,Phone,Electronics,3,95000,285000,Galle,Cash
+ORD00053,2026-07-10,Bag,Accessories,3,7500,22500,Negombo,Card
+ORD00054,2026-06-03,Water Bottle,Accessories,5,1500,7500,Kandy,Bank Transfer
+ORD00055,2026-03-13,Keyboard,Electronics,4,8500,34000,Batticaloa,Bank Transfer
+ORD00056,2026-05-31,Notebook,Stationery,1,800,800,Jaffna,Bank Transfer
+ORD00057,2026-10-21,Bag,Accessories,4,7500,30000,Kurunegala,Card
+ORD00058,2025-12-14,Phone,Electronics,5,95000,475000,Kandy,Bank Transfer
+ORD00059,2026-09-24,Laptop,Electronics,5,150000,750000,Batticaloa,Card
+ORD00060,2026-03-28,Bag,Accessories,1,7500,7500,Colombo,Card
+ORD00061,2026-04-12,Pen,Stationery,3,250,750,Matara,Card
+ORD00062,2026-06-20,Desk,Furniture,2,55000,110000,Batticaloa,Card
+ORD00063,2026-10-07,Phone,Electronics,2,95000,190000,Matara,Cash
+ORD00064,2026-06-05,Notebook,Stationery,4,800,3200,Jaffna,Cash
+ORD00065,2026-02-18,Water Bottle,Accessories,4,1500,6000,Kurunegala,Cash
+ORD00066,2026-10-14,Chair,Furniture,1,25000,25000,Jaffna,Bank Transfer
+ORD00067,2026-07-24,Bag,Accessories,3,7500,22500,Colombo,Card
+ORD00068,2026-08-05,Laptop,Electronics,5,150000,750000,Matara,Card
+ORD00069,2026-06-22,Mouse,Electronics,4,4500,18000,Kurunegala,Cash
+ORD00070,2026-07-07,Pen,Stationery,3,250,750,Batticaloa,Bank Transfer
+ORD00071,2026-10-10,Bag,Accessories,3,7500,22500,Galle,Bank Transfer
+ORD00072,2026-04-01,Pen,Stationery,5,250,1250,Jaffna,Card
+ORD00073,2025-12-04,Laptop,Electronics,2,150000,300000,Negombo,Cash
+ORD00074,2026-05-03,Notebook,Stationery,4,800,3200,Kandy,Card
+ORD00075,2026-11-11,Water Bottle,Accessories,1,1500,1500,Batticaloa,Bank Transfer
+ORD00076,2026-09-24,Keyboard,Electronics,3,8500,25500,Kurunegala,Cash
+ORD00077,2026-08-07,Bag,Accessories,1,7500,7500,Batticaloa,Bank Transfer
+ORD00078,2026-06-17,Bag,Accessories,3,7500,22500,Colombo,Card
+ORD00079,2026-05-17,Notebook,Stationery,2,800,1600,Negombo,Card
+ORD00080,2026-08-22,Chair,Furniture,2,25000,50000,Matara,Card
+ORD00081,2026-06-27,Notebook,Stationery,1,800,800,Colombo,Card
+ORD00082,2026-08-04,Keyboard,Electronics,2,8500,17000,Colombo,Card
+ORD00083,2026-10-05,Water Bottle,Accessories,2,1500,3000,Galle,Card
+ORD00084,2026-08-15,Pen,Stationery,4,250,1000,Galle,Card
+ORD00085,2026-07-19,Water Bottle,Accessories,1,1500,1500,Negombo,Card
+ORD00086,2026-11-10,Bag,Accessories,5,7500,37500,Jaffna,Cash
+ORD00087,2026-10-19,Water Bottle,Accessories,1,1500,1500,Matara,Card
+ORD00088,2026-06-06,Pen,Stationery,1,250,250,Colombo,Bank Transfer
+ORD00089,2026-06-20,Notebook,Stationery,4,800,3200,Kurunegala,Cash
+ORD00090,2026-08-16,Pen,Stationery,2,250,500,Galle,Cash
+ORD00091,2026-05-11,Phone,Electronics,1,95000,95000,Galle,Cash
+ORD00092,2026-04-24,Mouse,Electronics,4,4500,18000,Colombo,Cash
+ORD00093,2026-06-16,Notebook,Stationery,3,800,2400,Colombo,Cash
+ORD00094,2025-12-12,Phone,Electronics,4,95000,380000,Jaffna,Cash
+ORD00095,2026-10-25,Chair,Furniture,1,25000,25000,Jaffna,Bank Transfer
+ORD00096,2026-09-18,Desk,Furniture,2,55000,110000,Colombo,Bank Transfer
+ORD00097,2026-08-07,Desk,Furniture,2,55000,110000,Batticaloa,Cash
+ORD00098,2026-02-08,Notebook,Stationery,2,800,1600,Matara,Card
+ORD00099,2026-09-07,Water Bottle,Accessories,2,1500,3000,Matara,Cash
+ORD00100,2026-10-14,Pen,Stationery,1,250,250,Jaffna,Cash
+ORD00101,2026-01-01,Pen,Stationery,1,250,250,Kandy,Cash
+ORD00102,2026-11-19,Pen,Stationery,3,250,750,Colombo,Card
+ORD00103,2026-06-07,Water Bottle,Accessories,3,1500,4500,Jaffna,Card
+ORD00104,2026-08-12,Phone,Electronics,4,95000,380000,Colombo,Cash
+ORD00105,2026-03-11,Water Bottle,Accessories,1,1500,1500,Kurunegala,Bank Transfer
+ORD00106,2026-02-04,Mouse,Electronics,2,4500,9000,Matara,Cash
+ORD00107,2026-04-09,Notebook,Stationery,2,800,1600,Batticaloa,Cash
+ORD00108,2026-04-09,Laptop,Electronics,2,150000,300000,Negombo,Card
+ORD00109,2026-07-03,Laptop,Electronics,1,150000,150000,Kandy,Cash
+ORD00110,2026-04-30,Pen,Stationery,4,250,1000,Galle,Bank Transfer
+ORD00111,2026-11-08,Notebook,Stationery,1,800,800,Colombo,Cash
+ORD00112,2025-12-28,Mouse,Electronics,4,4500,18000,Negombo,Cash
+ORD00113,2026-09-06,Laptop,Electronics,3,150000,450000,Batticaloa,Cash
+ORD00114,2026-05-26,Phone,Electronics,2,95000,190000,Matara,Card
+ORD00115,2026-04-29,Keyboard,Electronics,1,8500,8500,Colombo,Card
+ORD00116,2026-07-10,Desk,Furniture,4,55000,220000,Kurunegala,Cash
+ORD00117,2026-09-28,Laptop,Electronics,1,150000,150000,Negombo,Cash
+ORD00118,2026-04-09,Phone,Electronics,3,95000,285000,Galle,Cash
+ORD00119,2025-12-06,Water Bottle,Accessories,1,1500,1500,Jaffna,Card
+ORD00120,2026-02-11,Water Bottle,Accessories,3,1500,4500,Kurunegala,Bank Transfer
+ORD00121,2026-07-15,Keyboard,Electronics,4,8500,34000,Colombo,Bank Transfer
+ORD00122,2026-01-03,Chair,Furniture,3,25000,75000,Kurunegala,Bank Transfer
+ORD00123,2026-10-18,Laptop,Electronics,3,150000,450000,Colombo,Bank Transfer
+ORD00124,2026-08-01,Chair,Furniture,1,25000,25000,Matara,Bank Transfer
+ORD00125,2026-04-20,Keyboard,Electronics,5,8500,42500,Kurunegala,Card
+ORD00126,2025-12-04,Mouse,Electronics,5,4500,22500,Galle,Card
+ORD00127,2026-11-13,Mouse,Electronics,2,4500,9000,Galle,Bank Transfer
+ORD00128,2026-04-15,Desk,Furniture,4,55000,220000,Batticaloa,Card
+ORD00129,2026-02-26,Water Bottle,Accessories,5,1500,7500,Kandy,Card
+ORD00130,2026-05-06,Laptop,Electronics,3,150000,450000,Colombo,Bank Transfer
+ORD00131,2026-06-24,Keyboard,Electronics,2,8500,17000,Kurunegala,Cash
+ORD00132,2026-06-12,Mouse,Electronics,2,4500,9000,Negombo,Card
+ORD00133,2026-09-07,Mouse,Electronics,1,4500,4500,Kurunegala,Cash
+ORD00134,2026-10-16,Chair,Furniture,3,25000,75000,Kandy,Card
+ORD00135,2026-11-18,Notebook,Stationery,1,800,800,Jaffna,Bank Transfer
+ORD00136,2025-12-23,Water Bottle,Accessories,1,1500,1500,Negombo,Card
+ORD00137,2026-08-05,Chair,Furniture,3,25000,75000,Batticaloa,Cash
+ORD00138,2026-03-21,Laptop,Electronics,1,150000,150000,Negombo,Bank Transfer
+ORD00139,2026-06-10,Mouse,Electronics,4,4500,18000,Matara,Card
+ORD00140,2026-09-22,Keyboard,Electronics,2,8500,17000,Matara,Cash
+ORD00141,2026-08-01,Notebook,Stationery,2,800,1600,Galle,Cash
+ORD00142,2026-09-05,Notebook,Stationery,2,800,1600,Negombo,Cash
+ORD00143,2026-02-28,Water Bottle,Accessories,3,1500,4500,Matara,Cash
+ORD00144,2026-06-29,Notebook,Stationery,3,800,2400,Negombo,Cash
+ORD00145,2026-06-05,Mouse,Electronics,5,4500,22500,Matara,Card
+ORD00146,2026-02-06,Bag,Accessories,1,7500,7500,Galle,Card
+ORD00147,2026-01-28,Chair,Furniture,5,25000,125000,Kurunegala,Cash
+ORD00148,2026-06-26,Keyboard,Electronics,3,8500,25500,Jaffna,Cash
+ORD00149,2026-05-21,Notebook,Stationery,2,800,1600,Batticaloa,Cash
+ORD00150,2026-04-26,Notebook,Stationery,1,800,800,Kandy,Cash
+ORD00151,2026-09-17,Laptop,Electronics,5,150000,750000,Galle,Cash
+ORD00152,2026-05-28,Pen,Stationery,5,250,1250,Galle,Card
+ORD00153,2025-12-17,Bag,Accessories,4,7500,30000,Kurunegala,Cash
+ORD00154,2025-12-03,Phone,Electronics,1,95000,95000,Batticaloa,Cash
+ORD00155,2026-01-21,Water Bottle,Accessories,3,1500,4500,Colombo,Cash
+ORD00156,2026-05-26,Laptop,Electronics,2,150000,300000,Negombo,Bank Transfer
+ORD00157,2026-02-13,Laptop,Electronics,4,150000,600000,Batticaloa,Bank Transfer
+ORD00158,2025-12-08,Notebook,Stationery,3,800,2400,Kandy,Bank Transfer
+ORD00159,2026-03-09,Notebook,Stationery,4,800,3200,Negombo,Cash
+ORD00160,2026-10-06,Laptop,Electronics,2,150000,300000,Kandy,Bank Transfer
+ORD00161,2026-04-15,Keyboard,Electronics,5,8500,42500,Jaffna,Card
+ORD00162,2026-08-23,Water Bottle,Accessories,4,1500,6000,Jaffna,Card
+ORD00163,2026-03-15,Notebook,Stationery,2,800,1600,Negombo,Cash
+ORD00164,2026-05-17,Bag,Accessories,5,7500,37500,Kandy,Bank Transfer
+ORD00165,2026-08-03,Bag,Accessories,5,7500,37500,Negombo,Card
+ORD00166,2026-05-12,Phone,Electronics,5,95000,475000,Batticaloa,Cash
+ORD00167,2025-11-30,Desk,Furniture,3,55000,165000,Batticaloa,Card
+ORD00168,2026-01-11,Chair,Furniture,5,25000,125000,Kurunegala,Cash
+ORD00169,2026-07-27,Keyboard,Electronics,1,8500,8500,Kurunegala,Cash
+ORD00170,2025-12-24,Bag,Accessories,1,7500,7500,Batticaloa,Card
+ORD00171,2026-06-16,Notebook,Stationery,2,800,1600,Negombo,Bank Transfer
+ORD00172,2026-04-16,Bag,Accessories,1,7500,7500,Galle,Bank Transfer
+ORD00173,2026-08-31,Notebook,Stationery,2,800,1600,Negombo,Card
+ORD00174,2026-01-03,Water Bottle,Accessories,2,1500,3000,Batticaloa,Card
+ORD00175,2026-01-01,Desk,Furniture,5,55000,275000,Matara,Bank Transfer
+ORD00176,2026-05-17,Chair,Furniture,3,25000,75000,Batticaloa,Cash
+ORD00177,2026-11-13,Phone,Electronics,1,95000,95000,Colombo,Bank Transfer
+ORD00178,2025-12-03,Water Bottle,Accessories,2,1500,3000,Kurunegala,Cash
+ORD00179,2026-10-05,Keyboard,Electronics,2,8500,17000,Kandy,Bank Transfer
+ORD00180,2026-06-26,Notebook,Stationery,2,800,1600,Galle,Bank Transfer
+ORD00181,2026-04-25,Keyboard,Electronics,4,8500,34000,Colombo,Card
+ORD00182,2025-12-28,Keyboard,Electronics,3,8500,25500,Kurunegala,Bank Transfer
+ORD00183,2026-06-30,Water Bottle,Accessories,4,1500,6000,Galle,Cash
+ORD00184,2026-08-26,Notebook,Stationery,4,800,3200,Matara,Card
+ORD00185,2026-08-03,Laptop,Electronics,4,150000,600000,Matara,Bank Transfer
+ORD00186,2026-05-05,Mouse,Electronics,3,4500,13500,Batticaloa,Card
+ORD00187,2025-12-11,Laptop,Electronics,1,150000,150000,Colombo,Bank Transfer
+ORD00188,2026-04-04,Desk,Furniture,3,55000,165000,Kurunegala,Cash
+ORD00189,2026-03-11,Water Bottle,Accessories,5,1500,7500,Batticaloa,Bank Transfer
+ORD00190,2026-06-01,Bag,Accessories,3,7500,22500,Galle,Cash
+ORD00191,2025-12-12,Keyboard,Electronics,2,8500,17000,Batticaloa,Cash
+ORD00192,2026-09-17,Pen,Stationery,4,250,1000,Colombo,Card
+ORD00193,2026-07-06,Keyboard,Electronics,3,8500,25500,Kurunegala,Bank Transfer
+ORD00194,2026-04-09,Chair,Furniture,1,25000,25000,Kurunegala,Cash
+ORD00195,2026-05-09,Laptop,Electronics,1,150000,150000,Kandy,Bank Transfer
+ORD00196,2026-04-14,Laptop,Electronics,5,150000,750000,Batticaloa,Bank Transfer
+ORD00197,2025-12-09,Notebook,Stationery,4,800,3200,Batticaloa,Cash
+ORD00198,2026-08-05,Phone,Electronics,2,95000,190000,Kurunegala,Cash
+ORD00199,2026-08-04,Desk,Furniture,4,55000,220000,Batticaloa,Cash
+ORD00200,2026-02-01,Notebook,Stationery,1,800,800,Kurunegala,Bank Transfer
+ORD00201,2026-11-08,Notebook,Stationery,1,800,800,Galle,Card
+ORD00202,2026-05-11,Mouse,Electronics,1,4500,4500,Kurunegala,Cash
+ORD00203,2025-12-24,Phone,Electronics,1,95000,95000,Negombo,Card
+ORD00204,2026-09-04,Pen,Stationery,4,250,1000,Batticaloa,Bank Transfer
+ORD00205,2026-11-02,Laptop,Electronics,4,150000,600000,Colombo,Cash
+ORD00206,2026-08-20,Chair,Furniture,5,25000,125000,Matara,Card
+ORD00207,2026-01-24,Desk,Furniture,3,55000,165000,Kurunegala,Cash
+ORD00208,2026-04-23,Desk,Furniture,5,55000,275000,Kandy,Cash
+ORD00209,2026-08-16,Laptop,Electronics,4,150000,600000,Matara,Bank Transfer
+ORD00210,2026-03-01,Desk,Furniture,1,55000,55000,Galle,Card
+ORD00211,2026-09-14,Desk,Furniture,3,55000,165000,Kandy,Card
+ORD00212,2025-12-30,Bag,Accessories,4,7500,30000,Kurunegala,Cash
+ORD00213,2026-10-16,Water Bottle,Accessories,1,1500,1500,Batticaloa,Cash
+ORD00214,2026-11-06,Phone,Electronics,3,95000,285000,Galle,Bank Transfer
+ORD00215,2026-07-31,Pen,Stationery,5,250,1250,Galle,Card
+ORD00216,2025-12-22,Keyboard,Electronics,2,8500,17000,Batticaloa,Card
+ORD00217,2026-09-20,Desk,Furniture,4,55000,220000,Batticaloa,Card
+ORD00218,2026-06-19,Chair,Furniture,4,25000,100000,Jaffna,Cash
+ORD00219,2026-04-29,Notebook,Stationery,4,800,3200,Negombo,Bank Transfer
+ORD00220,2026-06-26,Desk,Furniture,4,55000,220000,Kandy,Cash
+ORD00221,2026-03-28,Laptop,Electronics,2,150000,300000,Matara,Bank Transfer
+ORD00222,2026-01-25,Pen,Stationery,5,250,1250,Jaffna,Bank Transfer
+ORD00223,2026-11-19,Phone,Electronics,3,95000,285000,Kandy,Bank Transfer
+ORD00224,2026-08-11,Phone,Electronics,4,95000,380000,Negombo,Bank Transfer
+ORD00225,2026-09-25,Notebook,Stationery,5,800,4000,Negombo,Card
+ORD00226,2026-11-20,Pen,Stationery,2,250,500,Kandy,Card
+ORD00227,2026-03-23,Bag,Accessories,2,7500,15000,Kandy,Card
+ORD00228,2026-09-27,Notebook,Stationery,2,800,1600,Kandy,Card
+ORD00229,2026-10-20,Chair,Furniture,5,25000,125000,Galle,Bank Transfer
+ORD00230,2026-04-30,Phone,Electronics,3,95000,285000,Galle,Bank Transfer
+ORD00231,2026-04-22,Bag,Accessories,1,7500,7500,Jaffna,Cash
+ORD00232,2026-01-18,Bag,Accessories,4,7500,30000,Colombo,Cash
+ORD00233,2026-06-25,Keyboard,Electronics,3,8500,25500,Kandy,Card
+ORD00234,2026-04-10,Laptop,Electronics,1,150000,150000,Galle,Cash
+ORD00235,2026-06-18,Desk,Furniture,2,55000,110000,Negombo,Cash
+ORD00236,2026-01-15,Pen,Stationery,4,250,1000,Kandy,Cash
+ORD00237,2026-08-01,Water Bottle,Accessories,5,1500,7500,Colombo,Bank Transfer
+ORD00238,2026-02-02,Phone,Electronics,1,95000,95000,Matara,Cash
+ORD00239,2026-10-07,Phone,Electronics,3,95000,285000,Kandy,Card
+ORD00240,2026-07-16,Keyboard,Electronics,5,8500,42500,Kurunegala,Bank Transfer
+ORD00241,2026-04-29,Notebook,Stationery,1,800,800,Batticaloa,Card
+ORD00242,2026-05-16,Notebook,Stationery,4,800,3200,Kandy,Bank Transfer
+ORD00243,2025-12-24,Keyboard,Electronics,2,8500,17000,Galle,Card
+ORD00244,2026-09-13,Pen,Stationery,5,250,1250,Kandy,Bank Transfer
+ORD00245,2026-01-21,Bag,Accessories,2,7500,15000,Kandy,Bank Transfer
+ORD00246,2026-05-25,Keyboard,Electronics,2,8500,17000,Batticaloa,Bank Transfer
+ORD00247,2026-08-16,Mouse,Electronics,1,4500,4500,Jaffna,Bank Transfer
+ORD00248,2025-12-08,Keyboard,Electronics,1,8500,8500,Batticaloa,Bank Transfer
+ORD00249,2026-04-14,Notebook,Stationery,2,800,1600,Galle,Bank Transfer
+ORD00250,2026-05-23,Notebook,Stationery,1,800,800,Jaffna,Card
+ORD00251,2026-11-03,Water Bottle,Accessories,3,1500,4500,Jaffna,Cash
+ORD00252,2026-09-12,Keyboard,Electronics,5,8500,42500,Galle,Cash
+ORD00253,2026-09-13,Laptop,Electronics,1,150000,150000,Matara,Bank Transfer
+ORD00254,2026-09-05,Chair,Furniture,4,25000,100000,Negombo,Cash
+ORD00255,2026-09-02,Pen,Stationery,3,250,750,Negombo,Card
+ORD00256,2026-08-16,Water Bottle,Accessories,3,1500,4500,Negombo,Card
+ORD00257,2026-05-24,Laptop,Electronics,2,150000,300000,Jaffna,Card
+ORD00258,2026-03-27,Keyboard,Electronics,4,8500,34000,Batticaloa,Card
+ORD00259,2026-05-15,Mouse,Electronics,4,4500,18000,Batticaloa,Card
+ORD00260,2026-10-03,Desk,Furniture,1,55000,55000,Galle,Card
+ORD00261,2026-09-26,Chair,Furniture,3,25000,75000,Negombo,Cash
+ORD00262,2025-12-10,Laptop,Electronics,3,150000,450000,Kurunegala,Card
+ORD00263,2026-01-30,Pen,Stationery,4,250,1000,Kandy,Cash
+ORD00264,2026-06-20,Phone,Electronics,2,95000,190000,Kurunegala,Cash
+ORD00265,2026-04-05,Pen,Stationery,2,250,500,Galle,Bank Transfer
+ORD00266,2026-11-03,Notebook,Stationery,3,800,2400,Matara,Cash
+ORD00267,2026-06-18,Chair,Furniture,5,25000,125000,Kurunegala,Card
+ORD00268,2026-06-17,Water Bottle,Accessories,4,1500,6000,Colombo,Bank Transfer
+ORD00269,2026-07-04,Phone,Electronics,4,95000,380000,Galle,Bank Transfer
+ORD00270,2026-01-22,Bag,Accessories,2,7500,15000,Kandy,Bank Transfer
+ORD00271,2026-04-12,Desk,Furniture,4,55000,220000,Kurunegala,Bank Transfer
+ORD00272,2026-06-12,Laptop,Electronics,4,150000,600000,Kurunegala,Card
+ORD00273,2026-01-09,Laptop,Electronics,2,150000,300000,Colombo,Card
+ORD00274,2026-06-29,Keyboard,Electronics,3,8500,25500,Kandy,Card
+ORD00275,2026-09-08,Keyboard,Electronics,2,8500,17000,Galle,Bank Transfer
+ORD00276,2026-04-22,Keyboard,Electronics,2,8500,17000,Jaffna,Card
+ORD00277,2026-02-25,Water Bottle,Accessories,4,1500,6000,Colombo,Card
+ORD00278,2026-11-11,Bag,Accessories,4,7500,30000,Jaffna,Bank Transfer
+ORD00279,2026-07-09,Desk,Furniture,2,55000,110000,Negombo,Cash
+ORD00280,2026-04-11,Pen,Stationery,3,250,750,Negombo,Card
+ORD00281,2026-01-05,Keyboard,Electronics,4,8500,34000,Jaffna,Card
+ORD00282,2026-03-15,Water Bottle,Accessories,4,1500,6000,Colombo,Cash
+ORD00283,2026-11-26,Phone,Electronics,2,95000,190000,Batticaloa,Card
+ORD00284,2026-06-14,Phone,Electronics,1,95000,95000,Batticaloa,Cash
+ORD00285,2026-03-04,Bag,Accessories,5,7500,37500,Kurunegala,Cash
+ORD00286,2026-02-16,Phone,Electronics,2,95000,190000,Colombo,Bank Transfer
+ORD00287,2026-11-09,Mouse,Electronics,1,4500,4500,Batticaloa,Bank Transfer
+ORD00288,2026-04-04,Pen,Stationery,3,250,750,Galle,Card
+ORD00289,2026-03-12,Notebook,Stationery,2,800,1600,Galle,Cash
+ORD00290,2026-05-03,Laptop,Electronics,5,150000,750000,Galle,Bank Transfer
+ORD00291,2025-12-16,Chair,Furniture,3,25000,75000,Batticaloa,Card
+ORD00292,2026-11-29,Keyboard,Electronics,5,8500,42500,Matara,Card
+ORD00293,2026-06-12,Keyboard,Electronics,2,8500,17000,Kandy,Cash
+ORD00294,2025-12-31,Desk,Furniture,2,55000,110000,Kurunegala,Cash
+ORD00295,2026-02-14,Bag,Accessories,4,7500,30000,Colombo,Bank Transfer
+ORD00296,2026-06-14,Laptop,Electronics,3,150000,450000,Colombo,Bank Transfer
+ORD00297,2026-02-15,Bag,Accessories,4,7500,30000,Kurunegala,Bank Transfer
+ORD00298,2026-09-20,Mouse,Electronics,2,4500,9000,Galle,Card
+ORD00299,2026-11-11,Notebook,Stationery,2,800,1600,Batticaloa,Bank Transfer
+ORD00300,2026-11-10,Chair,Furniture,2,25000,50000,Kurunegala,Card
+ORD00301,2025-12-06,Pen,Stationery,5,250,1250,Jaffna,Bank Transfer
+ORD00302,2026-02-13,Pen,Stationery,3,250,750,Kurunegala,Cash
+ORD00303,2026-03-14,Pen,Stationery,4,250,1000,Negombo,Bank Transfer
+ORD00304,2026-07-07,Keyboard,Electronics,2,8500,17000,Matara,Bank Transfer
+ORD00305,2026-02-27,Laptop,Electronics,3,150000,450000,Matara,Bank Transfer
+ORD00306,2026-01-02,Pen,Stationery,2,250,500,Galle,Card
+ORD00307,2026-07-21,Laptop,Electronics,2,150000,300000,Galle,Cash
+ORD00308,2026-04-02,Bag,Accessories,2,7500,15000,Jaffna,Cash
+ORD00309,2026-01-01,Notebook,Stationery,2,800,1600,Matara,Card
+ORD00310,2026-04-11,Phone,Electronics,1,95000,95000,Negombo,Bank Transfer
+ORD00311,2026-07-03,Bag,Accessories,5,7500,37500,Galle,Bank Transfer
+ORD00312,2026-06-26,Keyboard,Electronics,2,8500,17000,Colombo,Card
+ORD00313,2026-01-20,Desk,Furniture,3,55000,165000,Galle,Bank Transfer
+ORD00314,2026-11-25,Notebook,Stationery,4,800,3200,Negombo,Bank Transfer
+ORD00315,2026-11-10,Chair,Furniture,4,25000,100000,Kandy,Bank Transfer
+ORD00316,2026-10-10,Notebook,Stationery,2,800,1600,Kurunegala,Cash
+ORD00317,2026-11-28,Desk,Furniture,5,55000,275000,Colombo,Cash
+ORD00318,2026-06-25,Notebook,Stationery,3,800,2400,Batticaloa,Bank Transfer
+ORD00319,2026-01-21,Mouse,Electronics,1,4500,4500,Batticaloa,Cash
+ORD00320,2026-10-01,Bag,Accessories,1,7500,7500,Matara,Cash
+ORD00321,2026-11-15,Keyboard,Electronics,1,8500,8500,Kandy,Card
+ORD00322,2026-06-05,Phone,Electronics,3,95000,285000,Galle,Cash
+ORD00323,2026-06-09,Phone,Electronics,4,95000,380000,Colombo,Cash
+ORD00324,2026-09-09,Mouse,Electronics,5,4500,22500,Galle,Card
+ORD00325,2026-05-03,Desk,Furniture,5,55000,275000,Kandy,Bank Transfer
+ORD00326,2026-09-27,Keyboard,Electronics,4,8500,34000,Batticaloa,Bank Transfer
+ORD00327,2025-12-10,Bag,Accessories,2,7500,15000,Negombo,Card
+ORD00328,2026-03-09,Mouse,Electronics,4,4500,18000,Negombo,Bank Transfer
+ORD00329,2026-09-03,Desk,Furniture,1,55000,55000,Kandy,Card
+ORD00330,2026-10-19,Bag,Accessories,5,7500,37500,Galle,Bank Transfer
+ORD00331,2026-10-17,Keyboard,Electronics,2,8500,17000,Galle,Cash
+ORD00332,2026-07-12,Keyboard,Electronics,1,8500,8500,Jaffna,Bank Transfer
+ORD00333,2026-11-01,Chair,Furniture,1,25000,25000,Galle,Cash
+ORD00334,2026-06-06,Laptop,Electronics,3,150000,450000,Kurunegala,Card
+ORD00335,2026-04-11,Mouse,Electronics,2,4500,9000,Jaffna,Cash
+ORD00336,2026-05-02,Mouse,Electronics,3,4500,13500,Negombo,Bank Transfer
+ORD00337,2026-11-20,Water Bottle,Accessories,5,1500,7500,Matara,Cash
+ORD00338,2026-02-25,Desk,Furniture,3,55000,165000,Batticaloa,Bank Transfer
+ORD00339,2026-10-22,Phone,Electronics,5,95000,475000,Matara,Card
+ORD00340,2026-06-12,Laptop,Electronics,1,150000,150000,Colombo,Cash
+ORD00341,2026-11-24,Mouse,Electronics,4,4500,18000,Matara,Cash
+ORD00342,2026-01-17,Water Bottle,Accessories,5,1500,7500,Colombo,Bank Transfer
+ORD00343,2026-07-24,Phone,Electronics,3,95000,285000,Kandy,Cash
+ORD00344,2026-08-03,Bag,Accessories,2,7500,15000,Jaffna,Card
+ORD00345,2025-12-02,Mouse,Electronics,4,4500,18000,Colombo,Cash
+ORD00346,2026-11-13,Chair,Furniture,5,25000,125000,Negombo,Card
+ORD00347,2026-10-04,Notebook,Stationery,4,800,3200,Kurunegala,Cash
+ORD00348,2026-10-03,Keyboard,Electronics,4,8500,34000,Kandy,Bank Transfer
+ORD00349,2026-07-21,Water Bottle,Accessories,5,1500,7500,Jaffna,Bank Transfer
+ORD00350,2026-07-24,Water Bottle,Accessories,3,1500,4500,Batticaloa,Bank Transfer
+ORD00351,2026-06-10,Bag,Accessories,3,7500,22500,Kandy,Cash
+ORD00352,2026-04-12,Phone,Electronics,4,95000,380000,Kurunegala,Cash
+ORD00353,2026-08-27,Mouse,Electronics,4,4500,18000,Galle,Card
+ORD00354,2026-07-15,Notebook,Stationery,2,800,1600,Matara,Card
+ORD00355,2026-01-16,Desk,Furniture,5,55000,275000,Jaffna,Bank Transfer
+ORD00356,2026-08-25,Water Bottle,Accessories,5,1500,7500,Colombo,Bank Transfer
+ORD00357,2025-12-20,Water Bottle,Accessories,1,1500,1500,Batticaloa,Bank Transfer
+ORD00358,2026-04-19,Keyboard,Electronics,2,8500,17000,Batticaloa,Card
+ORD00359,2026-10-30,Keyboard,Electronics,4,8500,34000,Negombo,Card
+ORD00360,2026-05-27,Keyboard,Electronics,2,8500,17000,Negombo,Cash
+ORD00361,2026-04-19,Bag,Accessories,5,7500,37500,Jaffna,Card
+ORD00362,2026-08-16,Keyboard,Electronics,3,8500,25500,Matara,Card
+ORD00363,2026-10-28,Mouse,Electronics,2,4500,9000,Colombo,Bank Transfer
+ORD00364,2026-05-12,Notebook,Stationery,3,800,2400,Matara,Bank Transfer
+ORD00365,2026-04-01,Laptop,Electronics,3,150000,450000,Galle,Card
+ORD00366,2026-04-18,Pen,Stationery,5,250,1250,Galle,Card
+ORD00367,2026-02-22,Mouse,Electronics,2,4500,9000,Galle,Bank Transfer
+ORD00368,2026-09-25,Keyboard,Electronics,5,8500,42500,Jaffna,Cash
+ORD00369,2026-05-23,Desk,Furniture,2,55000,110000,Jaffna,Cash
+ORD00370,2026-04-12,Notebook,Stationery,3,800,2400,Galle,Card
+ORD00371,2026-10-11,Pen,Stationery,2,250,500,Colombo,Card
+ORD00372,2026-09-18,Water Bottle,Accessories,5,1500,7500,Colombo,Bank Transfer
+ORD00373,2026-02-12,Phone,Electronics,4,95000,380000,Matara,Cash
+ORD00374,2026-10-14,Chair,Furniture,3,25000,75000,Jaffna,Cash
+ORD00375,2026-02-08,Phone,Electronics,4,95000,380000,Galle,Cash
+ORD00376,2026-04-27,Laptop,Electronics,3,150000,450000,Jaffna,Cash
+ORD00377,2026-10-09,Notebook,Stationery,5,800,4000,Negombo,Cash
+ORD00378,2025-12-24,Pen,Stationery,2,250,500,Colombo,Bank Transfer
+ORD00379,2026-10-22,Keyboard,Electronics,1,8500,8500,Kandy,Cash
+ORD00380,2026-05-10,Water Bottle,Accessories,5,1500,7500,Colombo,Cash
+ORD00381,2026-04-24,Mouse,Electronics,2,4500,9000,Batticaloa,Card
+ORD00382,2026-06-12,Water Bottle,Accessories,5,1500,7500,Kurunegala,Cash
+ORD00383,2026-03-13,Notebook,Stationery,4,800,3200,Negombo,Cash
+ORD00384,2026-10-18,Bag,Accessories,3,7500,22500,Galle,Bank Transfer
+ORD00385,2026-11-24,Notebook,Stationery,5,800,4000,Kurunegala,Bank Transfer
+ORD00386,2026-02-05,Water Bottle,Accessories,5,1500,7500,Colombo,Bank Transfer
+ORD00387,2026-10-28,Keyboard,Electronics,2,8500,17000,Galle,Card
+ORD00388,2026-07-05,Keyboard,Electronics,4,8500,34000,Colombo,Card
+ORD00389,2026-04-25,Keyboard,Electronics,3,8500,25500,Batticaloa,Bank Transfer
+ORD00390,2026-04-22,Pen,Stationery,3,250,750,Kandy,Cash
+ORD00391,2025-12-26,Phone,Electronics,5,95000,475000,Batticaloa,Bank Transfer
+ORD00392,2026-11-22,Desk,Furniture,1,55000,55000,Galle,Card
+ORD00393,2026-03-24,Laptop,Electronics,2,150000,300000,Jaffna,Card
+ORD00394,2026-01-16,Notebook,Stationery,1,800,800,Batticaloa,Card
+ORD00395,2026-11-17,Phone,Electronics,2,95000,190000,Matara,Cash
+ORD00396,2026-03-13,Bag,Accessories,5,7500,37500,Matara,Card
+ORD00397,2026-06-13,Mouse,Electronics,2,4500,9000,Galle,Cash
+ORD00398,2026-10-14,Phone,Electronics,5,95000,475000,Galle,Cash
+ORD00399,2026-07-23,Chair,Furniture,4,25000,100000,Jaffna,Bank Transfer
+ORD00400,2026-04-04,Keyboard,Electronics,5,8500,42500,Negombo,Cash
+ORD00401,2025-12-21,Chair,Furniture,5,25000,125000,Jaffna,Card
+ORD00402,2026-04-26,Mouse,Electronics,1,4500,4500,Kurunegala,Bank Transfer
+ORD00403,2025-12-20,Notebook,Stationery,4,800,3200,Kurunegala,Bank Transfer
+ORD00404,2026-07-15,Chair,Furniture,4,25000,100000,Batticaloa,Card
+ORD00405,2026-04-29,Keyboard,Electronics,2,8500,17000,Negombo,Card
+ORD00406,2026-03-25,Mouse,Electronics,3,4500,13500,Galle,Bank Transfer
+ORD00407,2026-01-10,Laptop,Electronics,1,150000,150000,Matara,Cash
+ORD00408,2026-05-29,Bag,Accessories,1,7500,7500,Galle,Card
+ORD00409,2026-07-10,Desk,Furniture,5,55000,275000,Jaffna,Bank Transfer
+ORD00410,2026-09-23,Keyboard,Electronics,3,8500,25500,Kandy,Bank Transfer
+ORD00411,2026-08-31,Pen,Stationery,5,250,1250,Colombo,Card
+ORD00412,2026-04-05,Chair,Furniture,3,25000,75000,Matara,Cash
+ORD00413,2026-03-04,Mouse,Electronics,5,4500,22500,Colombo,Card
+ORD00414,2026-08-08,Mouse,Electronics,3,4500,13500,Negombo,Bank Transfer
+ORD00415,2026-05-21,Phone,Electronics,1,95000,95000,Batticaloa,Bank Transfer
+ORD00416,2026-03-13,Laptop,Electronics,2,150000,300000,Jaffna,Card
+ORD00417,2026-10-22,Desk,Furniture,5,55000,275000,Matara,Card
+ORD00418,2026-05-19,Bag,Accessories,2,7500,15000,Galle,Cash
+ORD00419,2026-07-06,Bag,Accessories,4,7500,30000,Matara,Cash
+ORD00420,2026-07-09,Laptop,Electronics,2,150000,300000,Jaffna,Card
+ORD00421,2026-04-12,Bag,Accessories,4,7500,30000,Colombo,Card
+ORD00422,2026-03-06,Chair,Furniture,5,25000,125000,Colombo,Cash
+ORD00423,2026-08-25,Pen,Stationery,2,250,500,Kurunegala,Bank Transfer
+ORD00424,2026-05-25,Desk,Furniture,3,55000,165000,Kurunegala,Bank Transfer
+ORD00425,2026-06-12,Desk,Furniture,5,55000,275000,Colombo,Cash
+ORD00426,2026-07-11,Bag,Accessories,2,7500,15000,Kurunegala,Card
+ORD00427,2026-11-16,Phone,Electronics,5,95000,475000,Kurunegala,Bank Transfer
+ORD00428,2026-11-23,Phone,Electronics,4,95000,380000,Jaffna,Bank Transfer
+ORD00429,2026-03-16,Water Bottle,Accessories,5,1500,7500,Galle,Card
+ORD00430,2026-04-09,Pen,Stationery,5,250,1250,Kurunegala,Bank Transfer
+ORD00431,2025-12-18,Notebook,Stationery,3,800,2400,Batticaloa,Card
+ORD00432,2026-02-08,Laptop,Electronics,5,150000,750000,Negombo,Card
+ORD00433,2026-01-16,Water Bottle,Accessories,2,1500,3000,Jaffna,Card
+ORD00434,2025-12-07,Mouse,Electronics,3,4500,13500,Jaffna,Cash
+ORD00435,2026-05-15,Mouse,Electronics,2,4500,9000,Batticaloa,Card
+ORD00436,2026-08-13,Keyboard,Electronics,3,8500,25500,Negombo,Bank Transfer
+ORD00437,2026-06-10,Phone,Electronics,3,95000,285000,Negombo,Card
+ORD00438,2026-09-10,Mouse,Electronics,4,4500,18000,Colombo,Bank Transfer
+ORD00439,2026-01-20,Pen,Stationery,2,250,500,Galle,Cash
+ORD00440,2026-06-03,Phone,Electronics,5,95000,475000,Kandy,Cash
+ORD00441,2026-06-25,Laptop,Electronics,1,150000,150000,Kandy,Cash
+ORD00442,2025-12-16,Phone,Electronics,3,95000,285000,Colombo,Bank Transfer
+ORD00443,2026-05-31,Phone,Electronics,4,95000,380000,Matara,Card
+ORD00444,2026-06-28,Keyboard,Electronics,3,8500,25500,Colombo,Cash
+ORD00445,2026-01-23,Notebook,Stationery,2,800,1600,Negombo,Card
+ORD00446,2026-04-05,Bag,Accessories,1,7500,7500,Negombo,Cash
+ORD00447,2026-11-03,Water Bottle,Accessories,5,1500,7500,Negombo,Card
+ORD00448,2026-04-22,Keyboard,Electronics,4,8500,34000,Matara,Card
+ORD00449,2026-11-11,Laptop,Electronics,1,150000,150000,Galle,Cash
+ORD00450,2026-11-30,Keyboard,Electronics,1,8500,8500,Matara,Cash
+ORD00451,2026-02-23,Phone,Electronics,5,95000,475000,Negombo,Card
+ORD00452,2026-07-20,Bag,Accessories,1,7500,7500,Matara,Card
+ORD00453,2026-10-31,Water Bottle,Accessories,4,1500,6000,Batticaloa,Card
+ORD00454,2025-12-12,Mouse,Electronics,2,4500,9000,Matara,Card
+ORD00455,2026-05-28,Phone,Electronics,1,95000,95000,Matara,Card
+ORD00456,2026-06-13,Water Bottle,Accessories,2,1500,3000,Matara,Card
+ORD00457,2026-11-14,Desk,Furniture,2,55000,110000,Kurunegala,Cash
+ORD00458,2026-11-18,Laptop,Electronics,4,150000,600000,Negombo,Card
+ORD00459,2026-11-09,Water Bottle,Accessories,3,1500,4500,Kurunegala,Card
+ORD00460,2026-07-21,Pen,Stationery,5,250,1250,Negombo,Bank Transfer
+ORD00461,2026-09-26,Desk,Furniture,1,55000,55000,Kandy,Card
+ORD00462,2026-03-22,Notebook,Stationery,4,800,3200,Batticaloa,Bank Transfer
+ORD00463,2026-08-31,Chair,Furniture,3,25000,75000,Kurunegala,Bank Transfer
+ORD00464,2026-07-13,Pen,Stationery,2,250,500,Batticaloa,Card
+ORD00465,2026-11-14,Notebook,Stationery,1,800,800,Jaffna,Card
+ORD00466,2025-12-05,Phone,Electronics,2,95000,190000,Negombo,Cash
+ORD00467,2026-04-03,Water Bottle,Accessories,3,1500,4500,Matara,Bank Transfer
+ORD00468,2026-09-09,Laptop,Electronics,4,150000,600000,Kandy,Card
+ORD00469,2026-04-29,Desk,Furniture,1,55000,55000,Colombo,Card
+ORD00470,2026-02-26,Laptop,Electronics,3,150000,450000,Negombo,Card
+ORD00471,2026-08-24,Water Bottle,Accessories,2,1500,3000,Kurunegala,Cash
+ORD00472,2026-11-09,Chair,Furniture,2,25000,50000,Negombo,Bank Transfer
+ORD00473,2025-12-24,Keyboard,Electronics,5,8500,42500,Negombo,Card
+ORD00474,2026-11-03,Desk,Furniture,5,55000,275000,Galle,Bank Transfer
+ORD00475,2026-03-08,Bag,Accessories,4,7500,30000,Batticaloa,Card
+ORD00476,2026-03-20,Phone,Electronics,5,95000,475000,Negombo,Card
+ORD00477,2026-02-03,Chair,Furniture,2,25000,50000,Matara,Card
+ORD00478,2026-05-10,Bag,Accessories,1,7500,7500,Negombo,Cash
+ORD00479,2026-04-17,Phone,Electronics,5,95000,475000,Batticaloa,Cash
+ORD00480,2026-05-14,Phone,Electronics,2,95000,190000,Matara,Bank Transfer
+ORD00481,2025-12-16,Bag,Accessories,1,7500,7500,Kurunegala,Card
+ORD00482,2026-07-23,Mouse,Electronics,3,4500,13500,Colombo,Cash
+ORD00483,2025-12-05,Water Bottle,Accessories,2,1500,3000,Kandy,Card
+ORD00484,2026-06-10,Water Bottle,Accessories,3,1500,4500,Kurunegala,Card
+ORD00485,2026-08-18,Bag,Accessories,3,7500,22500,Matara,Bank Transfer
+ORD00486,2026-02-01,Pen,Stationery,3,250,750,Negombo,Cash
+ORD00487,2026-02-14,Notebook,Stationery,3,800,2400,Colombo,Cash
+ORD00488,2025-12-18,Chair,Furniture,4,25000,100000,Kandy,Card
+ORD00489,2026-03-14,Desk,Furniture,4,55000,220000,Kandy,Cash
+ORD00490,2026-06-21,Keyboard,Electronics,5,8500,42500,Kurunegala,Card
+ORD00491,2026-02-02,Phone,Electronics,4,95000,380000,Batticaloa,Bank Transfer
+ORD00492,2026-09-22,Chair,Furniture,5,25000,125000,Kurunegala,Card
+ORD00493,2026-09-12,Desk,Furniture,5,55000,275000,Galle,Cash
+ORD00494,2026-11-24,Desk,Furniture,1,55000,55000,Kandy,Card
+ORD00495,2026-06-24,Laptop,Electronics,2,150000,300000,Colombo,Cash
+ORD00496,2026-10-22,Keyboard,Electronics,2,8500,17000,Galle,Bank Transfer
+ORD00497,2026-02-13,Pen,Stationery,2,250,500,Negombo,Bank Transfer
+ORD00498,2026-03-27,Phone,Electronics,5,95000,475000,Colombo,Cash
+ORD00499,2026-06-12,Bag,Accessories,5,7500,37500,Kandy,Cash
+ORD00500,2026-11-01,Mouse,Electronics,4,4500,18000,Galle,Bank Transfer
